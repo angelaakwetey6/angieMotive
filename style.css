@@ -2,6 +2,9 @@ body{
     margin: 0;
     padding: 0;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
 }
 
 nav{
@@ -36,13 +39,22 @@ nav{
     color: rgb(232, 232, 8);
 }
 
+.folder1{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    align-items: center;
+    background-color: beige;
+    height: 100vh;
+}
+
 main{
     display: grid;
     grid-template-columns: repeat(2,1fr);
     padding: 20px 40px;
     gap: 10px;
     align-items: center;
-   background-color: beige;
+    width: 80%;
 }
 
 .image img{
@@ -60,4 +72,34 @@ main{
 
 .content p{
     font-size: 25px;
+}
+
+.content .bt{
+    display: flex;
+    gap: 40px;
+}
+
+.content .bt a {
+    text-decoration: none;
+    font-size: 20px;
+    background-color: rgb(131, 109, 0);
+    padding: 10px;
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+}
+
+.content .bt a:hover{
+    background-color:rgb(77, 64, 4) ;
+}
+
+.leftside h1{
+    font-size: 70px;
+}
+
+.leftside p{
+    font-size: 25px;
+}
+
+.leftside span{
+    color: rgb(131, 109, 0);
 }
